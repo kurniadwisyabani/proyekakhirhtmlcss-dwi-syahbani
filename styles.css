@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #e4e4e7;
+  line-height: 1.6;
+}
+
+a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #2e2e2e;
+  padding: 15px 0;
+}
+
+.header-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nama-web {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #b5b5b5;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.hero-teks {
+  flex: 1;
+}
+
+.foto-profil {
+  width: 280px;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid #2e2e2e;
+}
+
+.hero h1 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.subjudul {
+  color: #60a5fa;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin-bottom: 20px;
+  color: #b5b5b5;
+}
+
+.tombol {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #121212;
+  padding: 9px 16px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  background-color: #d4d4d8;
+  text-decoration: none;
+}
+
+/* Section */
+.bagian {
+  padding: 40px 0;
+  border-top: 1px solid #2a2a2a;
+}
+
+.bagian h2 {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.bagian p + p {
+  margin-top: 10px;
+}
+
+.info-list {
+  margin-top: 16px;
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+.info-list li {
+  margin-bottom: 4px;
+}
+
+/* Kotak */
+.kotak {
+  background-color: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+.kotak h3 {
+  font-size: 17px;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.kotak p {
+  font-size: 14px;
+  color: #b5b5b5;
+}
+
+/* Keahlian */
+.skill-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.skill-list li {
+  background-color: #262626;
+  border: 1px solid #3a3a3a;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* Sertifikat */
+.sertifikat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.sertifikat-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background-color: #111111;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  padding: 4px;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #2a2a2a;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #888888;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .foto-profil {
+    width: 100%;
+  }
+
+  .sertifikat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
